@@ -1,0 +1,95 @@
+Evaluating file n1_dvs.cmd
+---> (sde:clear)
+()
+---> (define Lc 0.01)
+Lc
+---> (define Lg 0.05)
+Lg
+---> (define Tch 0.002)
+Tch
+---> (define Tox 0.0017)
+Tox
+---> (define Tpass 0.01)
+Tpass
+---> (define Nc 1e+20)
+Nc
+---> (define Xo 0.0005)
+Xo
+---> (define Yo 0.005)
+Yo
+---> (define Xs 0.0005)
+Xs
+---> (define Ys 0.0005)
+Ys
+---> (define Tm 0.03)
+Tm
+---> (define Lx 0.1)
+Lx
+---> (sdegeo:create-rectangle (position (- 0 Tpass) 0.0 0.0) (position 0.0 Lc 0.0) HfO2 Box1)
+#[body 9 1]
+---> (sdegeo:create-rectangle (position 0.0 0.0 0.0) (position Tch Lc 0.0) Silicon Channel1)
+#[body 10 1]
+---> (sdegeo:create-rectangle (position Tch (- 0 Lx) 0.0) (position (+ Tch Tox) (+ Lc Lx) 0.0) HfO2 Box2)
+#[body 11 1]
+---> (sdegeo:create-rectangle (position (+ Tch Tox) (* 0.5 (- Lc Lg)) 0.0) (position (+ (+ Tch Tox) Tm) (- Lc (* 0.5 (- Lc Lg))) 0.0) Gold Gate1)
+#[body 12 1]
+---> (sdegeo:create-rectangle (position (- Tch Tm) (- 0.0 Lx) 0.0) (position Tch 0.0 0.0) Gold Source)
+#[body 13 1]
+---> (sdegeo:create-rectangle (position (- Tch Tm) Lc 0.0) (position Tch (+ Lc Lx) 0.0) Gold Drain)
+#[body 14 1]
+---> (sdedr:define-constant-profile Phosphorus_cha_1 PhosphorusActiveConcentration Nc)
+#t
+---> (sdedr:define-constant-profile-region Phosphorus_cha_1_DP Phosphorus_cha_1 Channel1)
+#t
+---> (sdegeo:define-contact-set Gate_h 4.0 (color:rgb 1.0 0.0 0.0) ##)
+()
+---> (sdegeo:define-contact-set Drain_h 4.0 (color:rgb 1.0 0.0 0.0) ||)
+()
+---> (sdegeo:define-contact-set Source_h 4.0 (color:rgb 1.0 0.0 0.0) ==)
+()
+---> (sdegeo:set-current-contact-set Gate_h)
+""
+---> (sdegeo:define-2d-contact (find-edge-id (position (+ (+ Tch Tox) Tm) (* 0.5 Lc) 0.0)) Gate_h)
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+---> (sdegeo:set-current-contact-set Source_h)
+"Gate_h"
+---> (sdegeo:define-2d-contact (find-edge-id (position (- Tch Tm) (- 0 (* 0.5 Lx)) 0.0)) Source_h)
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+---> (sdegeo:set-current-contact-set Drain_h)
+"Source_h"
+---> (sdegeo:define-2d-contact (find-edge-id (position (- Tch Tm) (+ Lc (* 0.5 Lx)) 0.0)) Drain_h)
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+---> (sdedr:define-refinement-size Si_Mesh1 Xs Ys (* 0.5 Xs) (* 0.5 Ys))
+#t
+---> (sdedr:define-refinement-material Si_Mesh_PL1 Si_Mesh1 Silicon)
+#t
+---> (sdedr:define-refinement-size Si_Mesh2 Xo Yo (* 0.5 Xo) (* 0.5 Yo))
+#t
+---> (sdedr:define-refinement-material Si_Mesh_PL2 Si_Mesh2 HfO2)
+#t
+---> (sdedr:define-refinement-size Si_Mesh3 Xo Yo (* 0.5 Xo) (* 0.5 Yo))
+#t
+---> (sdedr:define-refinement-material Si_Mesh_PL3 Si_Mesh3 Gold)
+#t
+---> (sdedr:define-refinement-size Si_Mesh4 Xo Yo (* 0.5 Xo) (* 0.5 Yo))
+#t
+---> (sdedr:define-refinement-material Si_Mesh_PL4 Si_Mesh4 Titanium)
+#t
+---> (sde:save-model n1)
+0
+---> (sde:build-mesh n1)
+#t
+---> #[end-of-file]
+"************************************************************************"
+"Sentaurus Structure Editor Obsolete commands"
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+"************************************************************************"
+"************************************************************************"
+"Sentaurus Structure Editor "
+"Start Time:    Fri Feb  6 11:15:38 2026"
+"End   Time:    Fri Feb  6 11:15:39 2026"
+"Total Execution Time (sec):    1"
+"Total System calls Time (sec): 0"
+"************************************************************************"

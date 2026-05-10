@@ -1,0 +1,9 @@
+* TEST 2: IdVd output curves
+* Run: F5 | Plot: Ix(x1:d)
+.lib gan_hemt_full.lib
+X1 drain gate 0 pGaN_HEMT
+VDS drain 0 0
+VGS gate  0 {vgs}
+.dc VDS 0 7 0.01
+.step param vgs list 0.5 0.75 1.0 1.25 1.5 1.75 2.0
+.end

@@ -1,0 +1,20 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\ivank\OneDrive\Рабочий стол\MTL Hack\boost_pgan.net
+Start Time: Sat May  9 15:15:15 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 100
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+Simulation stopped by user.
+Total elapsed time: 32.818 seconds.
+
+Files loaded:
+C:\Users\ivank\OneDrive\Рабочий стол\MTL Hack\boost_pgan.net
+C:\Users\ivank\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\ivank\AppData\Local\LTspice\lib\sub\pgan_hemt.lib
+C:\Users\ivank\OneDrive\Рабочий стол\MTL Hack\scs320am_ltspice.lib
+C:\Users\ivank\OneDrive\Рабочий стол\MTL Hack\SS PWM-1H.lib
+

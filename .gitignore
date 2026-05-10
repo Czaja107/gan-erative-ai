@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+**/.claude/settings.local.json
+
+# LTspice binary waveform dumps (large; regenerate by running simulations)
+*.raw

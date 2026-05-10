@@ -1,0 +1,110 @@
+
+                            Sentaurus Workbench spp 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 1994 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+spp is running on host 'copland' by user 'dierus'
+Binary: '/opt/synopsys/sentaurus/X-2025.06/tcad/current/linux64/bin/spp'
+Command line options: '-verbose -i -e sde /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/opt/synopsys/sentaurus/X-2025.06
+	STRELEASE=current
+	STROOT_LIB=/opt/synopsys/sentaurus/X-2025.06/tcad/current/lib
+	STDB=/homes/dierus/Sentaurus
+	DATEX=/opt/synopsys/sentaurus/X-2025.06/tcad/current/lib/datexcodes.txt
+	DISPLAY=localhost:10.0
+
+Preprocessing project '/homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp'
+Application mode : traditional
+spp will run in Global-per-node mode
+INITIALIZING PREPROCESSOR:
+Loading project tree '/homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/gtree.dat'
+Loading project variables '/homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/gvars.dat'
+--Get files to preprocess...
+  -->/homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_dvs.cmd
+  -->/homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_dvs.bnd
+  -->/homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_epi.csv
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_dvs.cmd
+Reading file /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_dvs.bnd
+Reading file /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_epi.csv
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_dvs.cmd for node 1
+  -Parameter substitution: '@Lc@' has been replaced by '0.015'
+
+  -Parameter substitution: '@Lg@' has been replaced by '0.001'
+
+  -Parameter substitution: '@Tc@' has been replaced by '0.001'
+
+  -Parameter substitution: '@Tox@' has been replaced by '0.004'
+
+  -Parameter substitution: '@Nc@' has been replaced by '1e20'
+
+  -Parameter substitution: '@Xo@' has been replaced by '0.0005'
+
+  -Parameter substitution: '@Yo@' has been replaced by '0.005'
+
+  -Parameter substitution: '@Xs@' has been replaced by '0.0005'
+
+  -Parameter substitution: '@Ys@' has been replaced by '0.0005'
+
+  -Parameter substitution: '@Tm@' has been replaced by '0.003'
+
+  -Parameter substitution: '@Lx@' has been replaced by '0.01'
+
++++Preprocessed results written to /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/pp1_dvs.cmd
+---------------------------------------
+Preprocessing file /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_dvs.bnd for node 1
++++Preprocessed results written to /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/pp1_dvs.bnd
+---------------------------------------
+Preprocessing file /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/sde_epi.csv for node 1
++++Preprocessed results written to /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/pp1_dvs.csv
+  -Parameter substitution: '@commands@' has been replaced by 'pp1_dvs.cmd'
+
+  -Parameter substitution: '@node@' has been replaced by '1'
+
+  -Parameter substitution: '@pwdout@' has been replaced by '/homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp'
+
+  -Parameter substitution: '@nodedir@' has been replaced by '.'
+
+  -Parameter substitution: '@node@' has been replaced by '1'
+
+cmd_line:-e -l n1_dvs.cmd
+  -Parameter substitution: '@stdout@' has been replaced by 'n1_dvs.out'
+
+  -Parameter substitution: '@node@' has been replaced by '1'
+
+post_tcl_cmd: extract_vars "$nodedir" n1_dvs.out 1 
++++Node successfully preprocessed+++
+Writing 'gexec.cmd'
+PREPROCESSING FINISHED, Thu Jan 15 12:36:23 2026
+STATUS: Ok
+Processing time = 0 s
+

@@ -1,0 +1,9 @@
+* TEST 5: Rds,on — linear region at full gate drive
+* Run: F5 | Plot: Ix(x1:d)
+* Rds,on = slope of VDS/ID at low VDS (cursor tool in LTspice)
+.lib gan_hemt_full.lib
+X1 drain gate 0 pGaN_HEMT
+VDS drain 0 0
+VGS gate  0 2.0
+.dc VDS 0 0.5 0.001
+.end

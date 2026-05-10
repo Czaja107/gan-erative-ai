@@ -1,0 +1,15 @@
+LTspice 24.1.8 for Windows
+Circuit: C:\Users\Czaja\Desktop\MTL Hack\test3_body_diode.cir
+Start Time: Sat May  9 23:06:05 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+.step 
+Total elapsed time: 2.332 seconds.
+
+Files loaded:
+C:\Users\Czaja\Desktop\MTL Hack\test3_body_diode.cir
+C:\Users\Czaja\Desktop\MTL Hack\gan_hemt_full.lib
+

@@ -1,0 +1,9 @@
+* TEST 4: Transient — gate drive, CGS/CGD charging
+* Run: F5 | Plot: Ix(x1:d) and V(gate)
+* Expect: drain current rises with gate voltage, slight lag = capacitance
+.lib gan_hemt_full.lib
+X1 drain gate 0 pGaN_HEMT
+VDS drain 0 5
+VGATE gate 0 PULSE(0 2 10n 5n 5n 80n 200n)
+.tran 0 200n 0 0.1n
+.end

@@ -1,0 +1,407 @@
+
+                          Sentaurus Structure Editor 
+
+                  Version Y-2026.03 for linux64 - Feb 17, 2026
+          Changelist number: 10492911, Compile host: sce-tcad-5229-002
+
+                    Copyright (c) 1994 - 2026 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+      Inc.  This software may only be used in accordance with the terms and
+  conditions of a written license agreement with Synopsys, Inc.  All other use,
+   reproduction, or distribution of this software is strictly prohibited.  By
+   installing, accessing, using, or executing this software, you agree that it
+  will reside on, operate within, and have access to the computers and networks
+    where such software is used ("Host System"), and that Synopsys may access
+     components and data of the Host System as necessary for it to function
+ properly, to authenticate and validate license keys, to verify that it is used
+ only in conformity with the applicable license restrictions, and to communicate
+                 error messages and associated data to Synopsys.
+
+
+Running on: eecscad01
+Hardware type: x86_64
+OS name: Linux
+OS release: 4.18.0-553.16.1.el8_10.x86_64
+OS version: #1 SMP Thu Aug 1 04:16:12 EDT 2024
+Process ID: 2379334
+
+Evaluating file sde_dvs.cmd
+
+---> (sde:define-parameter tSubs 5.0)
+
+---> (sde:define-parameter tNucleation 0.15)
+
+---> (sde:define-parameter tAlGaNBuffer 1.3)
+
+---> (sde:define-parameter tGaNBuffer 1.7)
+
+---> (sde:define-parameter NC 1e+19)
+
+---> (sde:define-parameter tChannel 0.2)
+
+---> (sde:define-parameter tBarrier 0.022)
+
+---> (sde:define-parameter tpGate 0.1)
+
+---> (sde:define-parameter NMg 3e+19)
+
+---> (sde:define-parameter sMg 0.005)
+
+---> (sde:define-parameter Nbg 1e+16)
+
+---> (sde:define-parameter tWGate 0.25)
+
+---> (sde:define-parameter tSiN 0.2)
+
+---> (sde:define-parameter r 0.01)
+
+---> (sde:define-parameter X0_Channel 0.0)
+
+---> (sde:define-parameter X0_Barrier (- X0_Channel tBarrier))
+
+---> (sde:define-parameter X0_pGate (- X0_Barrier tpGate))
+
+---> (sde:define-parameter X0_WGate (- X0_pGate tWGate tSiN))
+
+---> (sde:define-parameter X0_TiSD X0_WGate)
+
+---> (sde:define-parameter X0_GaNBuffer (+ X0_Channel tChannel))
+
+---> (sde:define-parameter X0_AlGaNBuffer (+ X0_GaNBuffer tGaNBuffer))
+
+---> (sde:define-parameter X0_Nucleation (+ X0_AlGaNBuffer tAlGaNBuffer))
+
+---> (sde:define-parameter X0_Subs (+ X0_Nucleation tNucleation))
+
+---> (sde:define-parameter X1_Subs (+ X0_Subs tSubs))
+
+---> (sde:define-parameter Lmg 4.0)
+
+---> (sde:define-parameter Lgc 2.0)
+
+---> (sde:define-parameter Lsg 2.0)
+
+---> (sde:define-parameter Lgd 12.0)
+
+---> (sde:define-parameter LpGaN 4.0)
+
+---> (sde:define-parameter Lohm 0.5)
+
+---> (sde:define-parameter yg 0.0)
+
+---> (sde:define-parameter Ymin (- yg (/ LpGaN 2.0) Lsg Lohm))
+
+---> (sde:define-parameter Ymax (+ yg (/ LpGaN 2.0) Lgd Lohm))
+
+---> (sde:define-parameter ymgl (- yg (/ Lmg 2.0)))
+
+---> (sde:define-parameter ymgr (+ yg (/ Lmg 2.0)))
+
+---> (sde:define-parameter ygcl (- yg (/ Lgc 2.0)))
+
+---> (sde:define-parameter ygcr (+ yg (/ Lgc 2.0)))
+
+---> (sde:define-parameter ypgl (- yg (/ LpGaN 2.0)))
+
+---> (sde:define-parameter ypgr (+ yg (/ LpGaN 2.0)))
+
+---> (sde:define-parameter ysr (+ Ymin Lohm))
+
+---> (sde:define-parameter ydl (- Ymax Lohm))
+
+---> (sdegeo:create-rectangle (position X0_Subs Ymin 0) (position X1_Subs Ymax 0) Silicon Subs)
+
+---> (sdedr:define-constant-profile DC.subs BoronActiveConcentration 1e+16)
+
+---> (sdedr:define-constant-profile-region CPM.subs DC.subs Subs)
+
+---> (sdegeo:create-rectangle (position X0_Nucleation Ymin 0) (position X0_Subs Ymax 0) AlN Nucleation)
+
+---> (sdegeo:create-rectangle (position X0_AlGaNBuffer Ymin 0) (position X0_Nucleation Ymax 0) AlGaN AlGaNBuffer)
+
+---> (sdegeo:create-rectangle (position X0_GaNBuffer Ymin 0) (position X0_AlGaNBuffer Ymax 0) GaN GaNBuffer)
+
+---> (sdedr:define-constant-profile DC.C DeepLevels NC)
+
+---> (sdedr:define-constant-profile-region CPM.C0 DC.C Nucleation)
+
+---> (sdedr:define-constant-profile-region CPM.C1 DC.C AlGaNBuffer)
+
+---> (sdedr:define-constant-profile-region CPM.C2 DC.C GaNBuffer)
+
+---> (sdegeo:create-rectangle (position X0_Channel Ymin 0) (position X0_GaNBuffer Ymax 0) GaN Channel)
+
+---> (sdegeo:create-rectangle (position X0_Barrier Ymin 0) (position X0_Channel (- ypgl 0.1) 0) AlGaN Barrier.l)
+
+---> (sdegeo:create-rectangle (position X0_Barrier (- ypgl 0.1) 0) (position X0_Channel (+ ypgr 0.1) 0) AlGaN Barrier)
+
+---> (sdegeo:create-rectangle (position X0_Barrier (+ ypgr 0.1) 0) (position X0_Channel Ymax 0) AlGaN Barrier.r)
+
+---> (sdegeo:create-rectangle (position X0_pGate ypgl 0) (position X0_Barrier ypgr 0) GaN pGate)
+
+---> (sdedr:define-refinement-window RW.pg Rectangle (position X0_pGate ypgl 0) (position X0_Barrier ypgr 0))
+
+---> (sdedr:define-constant-profile DC.pg pMagnesiumActiveConcentration NMg)
+
+---> (sdedr:define-constant-profile-placement CPM.pg DC.pg RW.pg sMg Gauss)
+
+---> (sdedr:define-refinement-window RW.Global Rectangle (position X0_pGate Ymin 0) (position X0_Subs Ymax 0))
+
+---> (sdedr:define-constant-profile DC.bgn NDopantActiveConcentration Nbg)
+
+---> (sdedr:define-constant-profile-placement CPM.bgn DC.bgn RW.Global)
+
+---> (define x1 (- X0_Barrier tSiN))
+
+---> (define x2 (- X0_pGate tSiN))
+
+---> (define y1 (- ypgl tSiN))
+
+---> (define y2 (+ ypgr tSiN))
+
+---> (sdegeo:set-default-boolean BAB)
+
+---> (sdegeo:create-rectangle (position x1 ysr 0) (position X0_Barrier ydl 0) Si3N4 Pass.1)
+
+---> (sdegeo:create-rectangle (position x2 y1 0) (position X0_Barrier y2 0) Si3N4 Passivation)
+
+---> (sdegeo:bool-unite (find-material-id Si3N4))
+
+---> (sdegeo:set-default-boolean ABA)
+
+---> (sdegeo:create-rectangle (position X0_WGate ygcl 0) (position (+ X0_pGate r) ygcr 0) XXX XXX)
+
+---> (sdegeo:fillet-2d (find-vertex-id (position (+ X0_pGate r) ygcl 0)) r)
+
+shortest edge: 0.010000
+shortest edge: 0.010000
+---> (sdegeo:fillet-2d (find-vertex-id (position (+ X0_pGate r) ygcr 0)) r)
+
+shortest edge: 0.010000
+shortest edge: 0.010000
+---> (sdegeo:delete-region (find-material-id XXX))
+
+---> (sdegeo:set-default-boolean BAB)
+
+---> (define WGate (sdegeo:create-rectangle (position X0_WGate ymgl 0) (position (+ X0_pGate r 0.001) ymgr 0) Tungsten gt))
+
+---> (sdegeo:set-default-boolean ABA)
+
+---> (define TiSource (sdegeo:create-rectangle (position X0_TiSD Ymin 0) (position (+ X0_Channel 0.1) ysr 0) Titanium src))
+
+---> (define TiDrain (sdegeo:create-rectangle (position X0_TiSD ydl 0) (position (+ X0_Channel 0.1) Ymax 0) Titanium drn))
+
+---> (sde:separate-lumps)
+
+---> (sdegeo:define-contact-set source)
+
+---> (sdegeo:set-current-contact-set source)
+
+---> (sdegeo:set-contact-boundary-edges TiSource)
+
+---> (sdegeo:delete-region TiSource)
+
+---> (sdegeo:define-contact-set drain)
+
+---> (sdegeo:set-current-contact-set drain)
+
+---> (sdegeo:set-contact-boundary-edges TiDrain)
+
+---> (sdegeo:delete-region TiDrain)
+
+---> (sdegeo:define-contact-set gate)
+
+---> (sdegeo:set-current-contact-set gate)
+
+---> (sdegeo:set-contact-boundary-edges WGate)
+
+---> (sdegeo:delete-region WGate)
+
+---> (sdegeo:define-contact-set bulk)
+
+---> (sdegeo:set-current-contact-set bulk)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position X1_Subs 0 0)) bulk)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sdegeo:define-contact-set thermal)
+
+---> (sdegeo:set-current-contact-set thermal)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position X1_Subs 0 0)) thermal)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sde:define-parameter Xmin X0_WGate)
+
+---> (sde:define-parameter Xmax X1_Subs)
+
+---> (sdedr:define-refinement-window RW.Global Rectangle (position Xmin Ymin 0) (position Xmax Ymax 0))
+
+---> (sdedr:define-refinement-size RS.Global 0.5 0.5 0.02 0.02)
+
+---> (sdedr:define-refinement-function RS.Global DopingConcentration MaxTransDiff 1.0)
+
+---> (sdedr:define-refinement-function RS.Global PMIUserfield1 MaxTransDiff 1.0)
+
+---> (sdedr:define-refinement-function RS.Global MaxLenInt GaN AlGaN 0.001 2.0 DoubleSide)
+
+---> (sdedr:define-refinement-function RS.Global MaxLenInt GaN Si3N4 0.02 2.0)
+
+---> (sdedr:define-refinement-function RS.Global MaxLenInt AlGaN Si3N4 0.002 2.0)
+
+---> (sdedr:define-refinement-function RS.Global MaxLenInt Silicon AlN 0.02 2.0)
+
+---> (sdedr:define-refinement-function RS.Global MaxLenInt AlGaN AlN 0.02 2.0)
+
+---> (sdedr:define-refinement-placement RP.Global RS.Global RW.Global)
+
+---> (sdedr:define-refinement-window RW.Chan Rectangle (position X0_pGate (- ypgl 0.4) 0) (position 0.2 (+ ypgr 0.4) 0))
+
+---> (sdedr:define-refinement-size RS.Chan 0.04 (/ (- ypgr ypgl) 8.0) 0.01 0.01)
+
+---> (sdedr:define-refinement-placement RP.Chan RS.Chan RW.Chan)
+
+---> (sdedr:define-refinement-window RW.tun Rectangle (position X0_pGate ygcl 0) (position (+ X0_pGate r 0.012) ygcr 0))
+
+---> (sdedr:define-refinement-size RS.tun 0.0004 888 0.0002 888)
+
+---> (sdedr:define-refinement-placement RP.tun RS.tun RW.tun)
+
+---> (sdedr:define-refinement-size RS.tun.corners 888 0.001 888 0.0002)
+
+---> (sdedr:define-refinement-window RW.tun.l Rectangle (position X0_pGate (- ygcl 0.01) 0) (position (+ X0_pGate r 0.008) (+ ygcl r) 0))
+
+---> (sdedr:define-refinement-placement RP.tun.l RS.tun.corners RW.tun.l)
+
+---> (sdedr:define-refinement-window RW.tun.r Rectangle (position X0_pGate (- ygcr r) 0) (position (+ X0_pGate r 0.008) (+ ygcr 0.01) 0))
+
+---> (sdedr:define-refinement-placement RP.tun.r RS.tun.corners RW.tun.r)
+
+---> (sdedr:define-refinement-size RS.depletion 0.002 888 0.0002 888)
+
+---> (sdedr:define-refinement-region RP.depletion RS.depletion pGate.t)
+
+---> (sdedr:define-refinement-size RS.bot 0.004 888 0.0002 888)
+
+---> (sdedr:define-refinement-region RP.bot RS.bot pGate.b)
+
+---> (sdedr:define-refinement-size RS.barrier 0.002 888 0.001 888)
+
+---> (sdedr:define-refinement-region RP.barrier RS.barrier Barrier)
+
+---> (sdedr:define-refinement-window RW.chcnt Rectangle (position X0_Barrier ypgl 0) (position (+ X0_Channel 0.01) ypgr 0))
+
+---> (sdedr:define-refinement-size RS.chcnt 999 (/ (- ypgr ypgl) 16.0) 888 0.001)
+
+---> (sdedr:define-refinement-placement RP.chcnt RS.chcnt RW.chcnt)
+
+---> (sdedr:define-refinement-window RW.hot Rectangle (position X0_Barrier (- ypgr 0.2) 0) (position (+ X0_Channel 0.4) (+ ypgr 0.4) 0))
+
+---> (sdedr:define-refinement-size RS.hot 0.04 0.04 0.001 0.001)
+
+---> (sdedr:define-refinement-placement RP.hot RS.hot RW.hot)
+
+---> (sde:build-mesh -AI n1_msh)
+
+
+                                Sentaurus Mesh 
+
+                  Version Y-2026.03 for linux64 - Feb 17, 2026
+          Changelist number: 10492911, Compile host: sce-tcad-5229-002
+
+                    Copyright (c) 2005 - 2026 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+      Inc.  This software may only be used in accordance with the terms and
+  conditions of a written license agreement with Synopsys, Inc.  All other use,
+   reproduction, or distribution of this software is strictly prohibited.  By
+   installing, accessing, using, or executing this software, you agree that it
+  will reside on, operate within, and have access to the computers and networks
+    where such software is used ("Host System"), and that Synopsys may access
+     components and data of the Host System as necessary for it to function
+ properly, to authenticate and validate license keys, to verify that it is used
+ only in conformity with the applicable license restrictions, and to communicate
+                 error messages and associated data to Synopsys.
+
+
+Running on: eecscad01
+Hardware type: x86_64
+OS name: Linux
+OS release: 4.18.0-553.16.1.el8_10.x86_64
+OS version: #1 SMP Thu Aug 1 04:16:12 EDT 2024
+Process ID: 2381996
+
+Flags used: -AI
+
+** Generating 2d grid **
+
+Creating binary tree...done.
+Imprinting binary tree on the boundary...done.
+Optimizing boundary nodes...done.
+
+Number of vertices after binary tree generation : 
+  19898 (tree) + 1245 (boundary)
+
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (0.2 -4.5)] at region=GaNBuffer
+nVerts = 1245  nTris = 1255  nRegs = 16
+bmin: -0.322 -4.5
+bmax: 8.35 14.5
+min area: 3.73287e-05  max area: 2.375  min edge length : 3.73287e-05
+total area  : 170 interface area: 114.244
+total volume: 181.008
+Conformal? true
+Are all boundaries on bbox? false
+==================================================================================
+** Delaunizing the mesh **
+
+Creating delaunizer input...done.
+Solving edges...done 
+Optimizing elements...done. (18094 vertices)
+Fixing diagonals...done.
+
+The final mesh has: 
+   17782 points.
+   35050 elements.
+      16 regions.
+Max. connectivity = 9 located at (-0.112928;0.995087)
+
+
+==============================  tri-grid quality  ================================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   15   6   8   2   3   3   3   8   6  47  .   .   .   .   .             
+---------------------------------------------------------------------------------
+minAngle: 0.00226168  maxAngle: 142.52
+nVerts = 17782  nTris = 35050  nMats = 11
+max connectivity (tris per node): 9 [near (-0.112928 0.995087)]
+bmin: -0.322 -4.5
+bmax: 8.35 14.5
+min edgeLength: 3.08423e-06  [near (-0.113453 -0.995485)]
+min volume: 2.28393e-11  max volume: 2.5745  Total volume: 162.566
+bbox  volume: 164.768
+Are all boundaries on bbox? false
+=================================================================================
+
+Smallest region: Barrier.l  Total volume: 0.0418
+Interpolating data...done.
+
+===============================  Timer Report===================================
+              Total Mesh Generation Time:      1.22s       100%
+                       Rate of #Vertices:  1.46e+04
+                          Rate of #Edges:  2.98e+04
+                          Rate of #Faces:  2.88e+04
+                       Rate of #Elements:         0
+
+                            Time Covered:         0s         0%
+
+
+"Meshing successful"
+---> #[end-of-file]
+
+"************************************************************************"
+"Sentaurus Structure Editor "
+"Start Time:    Sat May  9 15:11:10 2026"
+"End   Time:    Sat May  9 15:11:12 2026"
+"Total Execution Time (sec):    2"
+"Total System calls Time (sec): 0"
+"************************************************************************"

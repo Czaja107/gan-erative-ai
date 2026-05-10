@@ -1,0 +1,219 @@
+
+                          Sentaurus Structure Editor 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 1994 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Running on: copland
+Hardware type: x86_64
+OS name: Linux
+OS release: 4.18.0-513.24.1.el8_9.x86_64
+OS version: #1 SMP Thu Mar 14 14:20:09 EDT 2024
+Process ID: 3396483
+
+Evaluating file n1_dvs.cmd
+
+---> (sde:clear)
+
+---> (define Lc 0.01)
+
+---> (define Lg 0.05)
+
+---> (define Tch 0.002)
+
+---> (define Tox 0.0017)
+
+---> (define Tpass 0.01)
+
+---> (define Nc 1e+20)
+
+---> (define Xo 0.0005)
+
+---> (define Yo 0.005)
+
+---> (define Xs 0.0005)
+
+---> (define Ys 0.0005)
+
+---> (define Tm 0.03)
+
+---> (define Lx 0.1)
+
+---> (sdegeo:create-rectangle (position (- 0 Tpass) 0.0 0.0) (position 0.0 Lc 0.0) HfO2 Box1)
+
+---> (sdegeo:create-rectangle (position 0.0 0.0 0.0) (position Tch Lc 0.0) Silicon Channel1)
+
+---> (sdegeo:create-rectangle (position Tch (- 0 Lx) 0.0) (position (+ Tch Tox) (+ Lc Lx) 0.0) HfO2 Box2)
+
+---> (sdegeo:create-rectangle (position (+ Tch Tox) (* 0.5 (- Lc Lg)) 0.0) (position (+ (+ Tch Tox) Tm) (- Lc (* 0.5 (- Lc Lg))) 0.0) Gold Gate1)
+
+---> (sdegeo:create-rectangle (position (- Tch Tm) (- 0.0 Lx) 0.0) (position Tch 0.0 0.0) Gold Source)
+
+---> (sdegeo:create-rectangle (position (- Tch Tm) Lc 0.0) (position Tch (+ Lc Lx) 0.0) Gold Drain)
+
+---> (sdedr:define-constant-profile Phosphorus_cha_1 PhosphorusActiveConcentration Nc)
+
+---> (sdedr:define-constant-profile-region Phosphorus_cha_1_DP Phosphorus_cha_1 Channel1)
+
+---> (sdegeo:define-contact-set Gate_h 4.0 (color:rgb 1.0 0.0 0.0) ##)
+
+---> (sdegeo:define-contact-set Drain_h 4.0 (color:rgb 1.0 0.0 0.0) ||)
+
+---> (sdegeo:define-contact-set Source_h 4.0 (color:rgb 1.0 0.0 0.0) ==)
+
+---> (sdegeo:set-current-contact-set Gate_h)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position (+ (+ Tch Tox) Tm) (* 0.5 Lc) 0.0)) Gate_h)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sdegeo:set-current-contact-set Source_h)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position (- Tch Tm) (- 0 (* 0.5 Lx)) 0.0)) Source_h)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sdegeo:set-current-contact-set Drain_h)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position (- Tch Tm) (+ Lc (* 0.5 Lx)) 0.0)) Drain_h)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sdedr:define-refinement-size Si_Mesh1 Xs Ys (* 0.5 Xs) (* 0.5 Ys))
+
+---> (sdedr:define-refinement-material Si_Mesh_PL1 Si_Mesh1 Silicon)
+
+---> (sdedr:define-refinement-size Si_Mesh2 Xo Yo (* 0.5 Xo) (* 0.5 Yo))
+
+---> (sdedr:define-refinement-material Si_Mesh_PL2 Si_Mesh2 HfO2)
+
+---> (sdedr:define-refinement-size Si_Mesh3 Xo Yo (* 0.5 Xo) (* 0.5 Yo))
+
+---> (sdedr:define-refinement-material Si_Mesh_PL3 Si_Mesh3 Gold)
+
+---> (sdedr:define-refinement-size Si_Mesh4 Xo Yo (* 0.5 Xo) (* 0.5 Yo))
+
+---> (sdedr:define-refinement-material Si_Mesh_PL4 Si_Mesh4 Titanium)
+
+---> (sde:save-model n1)
+
+---> (sde:build-mesh n1)
+
+
+                                Sentaurus Mesh 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 2005 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Running on: copland
+Hardware type: x86_64
+OS name: Linux
+OS release: 4.18.0-513.24.1.el8_9.x86_64
+OS version: #1 SMP Thu Mar 14 14:20:09 EDT 2024
+Process ID: 3396519
+
+Flags used:
+
+** Generating 2d grid **
+
+Creating binary tree...done.
+Imprinting binary tree on the boundary...done.
+Optimizing boundary nodes...done.
+
+Number of vertices after binary tree generation : 
+  7458 (tree) + 691 (boundary)
+
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (-0.028 -0.1)] at region=Source
+nVerts = 691  nTris = 696  nRegs = 9
+bmin: -0.028 -0.1
+bmax: 0.0337 0.11
+min area: 7.8125e-05  max area: 0.00328125  min edge length : 7.8125e-05
+total area  : 0.8734 interface area: 0.294
+total volume: 0.0087345
+Conformal? true
+Are all boundaries on bbox? false
+==================================================================================
+** Delaunizing the mesh **
+
+Creating delaunizer input...done.
+Solving edges...done 
+Optimizing elements...done. (7500 vertices)
+Fixing diagonals...done.
+
+The final mesh has: 
+    7235 points.
+   13970 elements.
+       9 regions.
+Max. connectivity = 7 located at (-0.00968281;-0.000742188)
+
+
+==============================  tri-grid quality  ================================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   .   22   3   7   1   1   7   3  22  34                                
+---------------------------------------------------------------------------------
+minAngle: 1.99091  maxAngle: 90
+nVerts = 7235  nTris = 13970  nMats = 6
+max connectivity (tris per node): 7 [near (-0.00968281 -0.000742188)]
+bmin: -0.028 -0.1
+bmax: 0.0337 0.11
+min edgeLength: 4.21875e-05  [near (-2.10937e-05 -0)]
+min volume: 1.64795e-09  max volume: 7.90833e-07  Total volume: 0.007977
+bbox  volume: 0.012957
+Are all boundaries on bbox? false
+=================================================================================
+
+Smallest region: Channel1  Total volume: 2e-05
+Interpolating data...done.
+Saving file n1_msh.tdr...done.
+
+===============================  Timer Report===================================
+              Total Mesh Generation Time:     0.298s       100%
+                       Rate of #Vertices:  2.42e+04
+                          Rate of #Edges:  4.84e+04
+                          Rate of #Faces:  4.68e+04
+                       Rate of #Elements:         0
+
+                            Time Covered:         0s         0%
+
+
+"Meshing successful"
+---> #[end-of-file]
+
+"************************************************************************"
+"Sentaurus Structure Editor "
+"Start Time:    Fri Feb  6 11:15:38 2026"
+"End   Time:    Fri Feb  6 11:15:39 2026"
+"Total Execution Time (sec):    1"
+"Total System calls Time (sec): 0"
+"************************************************************************"

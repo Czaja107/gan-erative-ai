@@ -1,0 +1,23 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: May 07, 2026. 15:23:55.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: copland.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-513.24.1.el8_9.x86_64.
+###########################################
+
+load_file /homes/dierus/Sentaurus/tmp/g_copland_3005385_0.tmp/IdVg_n65_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVg_n65_des
+create_curve -axisX {Gate_h OuterVoltage} -axisY {Drain_h TotalCurrent} -dataset {IdVg_n65_des} -plot Plot_1
+#-> Curve_1
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0

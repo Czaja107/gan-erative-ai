@@ -1,0 +1,906 @@
+14:00:11 Dec 22 2025 <g_copland_3005385_0.tmp> submitted to the batch system
+14:00:12 Dec 22 2025     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+14:00:13 Dec 22 2025 --- job 1 <sde> exited abnormally: exit()
+14:00:16 Dec 22 2025 <g_copland_3005385_0.tmp> failed
+14:03:19 Dec 22 2025 <g_copland_3005385_0.tmp> submitted to the batch system
+14:03:20 Dec 22 2025     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+14:03:22 Dec 22 2025 +++ job 1 <sde> done: exit(0)
+14:03:25 Dec 22 2025 <g_copland_3005385_0.tmp> done (6 sec)
+14:04:31 Dec 22 2025 <g_copland_3005385_0.tmp> submitted to the batch system
+14:04:32 Dec 22 2025     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+14:04:34 Dec 22 2025 +++ job 1 <sde> done: exit(0)
+14:04:38 Dec 22 2025 <g_copland_3005385_0.tmp> done (7 sec)
+14:07:45 Dec 22 2025 <g_copland_3005385_0.tmp> submitted to the batch system
+14:07:47 Dec 22 2025 <g_copland_3005385_0.tmp> done (2 sec)
+14:08:16 Dec 22 2025 <g_copland_3005385_0.tmp> submitted to the batch system
+14:08:17 Dec 22 2025 <g_copland_3005385_0.tmp> done (1 sec)
+14:26:24 Dec 22 2025 <g_copland_3005385_0.tmp> submitted to the batch system
+14:26:26 Dec 22 2025 <g_copland_3005385_0.tmp> done (2 sec)
+14:27:11 Dec 22 2025 <g_copland_3005385_0.tmp> submitted to the batch system
+14:27:13 Dec 22 2025 <g_copland_3005385_0.tmp> done (2 sec)
+12:36:52 Jan 15 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:36:53 Jan 15 2026 <g_copland_3005385_0.tmp> done (1 sec)
+13:22:00 Jan 15 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+13:22:01 Jan 15 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+13:22:05 Jan 15 2026 +++ job 1 <sde> done: exit(0)
+13:22:07 Jan 15 2026 <g_copland_3005385_0.tmp> done (7 sec)
+15:04:24 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:04:25 Jan 21 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:04:32 Jan 21 2026 +++ job 1 <sde> done: exit(0)
+15:04:34 Jan 21 2026 <g_copland_3005385_0.tmp> done (10 sec)
+15:16:30 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:16:31 Jan 21 2026 <g_copland_3005385_0.tmp> failed: nok
+15:18:40 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:18:41 Jan 21 2026 <g_copland_3005385_0.tmp> failed: nok
+15:44:04 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:44:05 Jan 21 2026 <g_copland_3005385_0.tmp> failed: nok
+15:44:59 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:45:00 Jan 21 2026 <g_copland_3005385_0.tmp> failed: nok
+15:45:53 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:45:53 Jan 21 2026 <g_copland_3005385_0.tmp> failed: nok
+15:46:17 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:46:18 Jan 21 2026 <g_copland_3005385_0.tmp> failed: nok
+15:47:38 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:47:39 Jan 21 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+15:47:50 Jan 21 2026 --- job 14 <sdevice> exited abnormally: exit()
+15:47:52 Jan 21 2026 <g_copland_3005385_0.tmp> failed
+16:11:46 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:11:47 Jan 21 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+16:11:50 Jan 21 2026 +++ job 1 <sde> done: exit(0)
+16:11:53 Jan 21 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+16:11:59 Jan 21 2026 --- job 14 <sdevice> exited abnormally: exit()
+16:12:01 Jan 21 2026 <g_copland_3005385_0.tmp> failed
+16:14:19 Jan 21 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:14:20 Jan 21 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+16:14:23 Jan 21 2026 +++ job 1 <sde> done: exit(0)
+16:14:24 Jan 21 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+16:14:32 Jan 21 2026 --- job 14 <sdevice> exited abnormally: exit()
+16:14:34 Jan 21 2026 <g_copland_3005385_0.tmp> failed
+18:40:03 Jan 22 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:40:04 Jan 22 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:40:07 Jan 22 2026 +++ job 1 <sde> done: exit(0)
+18:40:09 Jan 22 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+18:40:26 Jan 22 2026 +++ job 14 <sdevice> done: exit(0)
+18:40:29 Jan 22 2026 <g_copland_3005385_0.tmp> done (26 sec)
+18:43:38 Jan 22 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:43:39 Jan 22 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:43:42 Jan 22 2026 +++ job 1 <sde> done: exit(0)
+18:43:43 Jan 22 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+18:44:03 Jan 22 2026 +++ job 14 <sdevice> done: exit(0)
+18:44:05 Jan 22 2026 <g_copland_3005385_0.tmp> done (27 sec)
+18:47:58 Jan 22 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:47:59 Jan 22 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:48:02 Jan 22 2026 +++ job 1 <sde> done: exit(0)
+18:48:03 Jan 22 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+18:48:11 Jan 22 2026 --- job 14 <sdevice> exited abnormally: exit()
+18:48:13 Jan 22 2026 <g_copland_3005385_0.tmp> failed
+18:50:33 Jan 22 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:50:34 Jan 22 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:50:37 Jan 22 2026 +++ job 1 <sde> done: exit(0)
+18:50:39 Jan 22 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+18:50:44 Jan 22 2026 --- job 14 <sdevice> exited abnormally: exit()
+18:50:46 Jan 22 2026 <g_copland_3005385_0.tmp> failed
+18:53:17 Jan 22 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:53:18 Jan 22 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:53:21 Jan 22 2026 +++ job 1 <sde> done: exit(0)
+18:53:23 Jan 22 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+18:53:32 Jan 22 2026 +++ job 14 <sdevice> done: exit(0)
+18:53:34 Jan 22 2026 <g_copland_3005385_0.tmp> done (17 sec)
+18:55:21 Jan 22 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:55:22 Jan 22 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:55:25 Jan 22 2026 +++ job 1 <sde> done: exit(0)
+18:55:27 Jan 22 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+18:55:39 Jan 22 2026 +++ job 14 <sdevice> done: exit(0)
+18:55:41 Jan 22 2026 <g_copland_3005385_0.tmp> done (20 sec)
+01:06:04 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:06:05 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:06:07 Jan 24 2026 --- job 1 <sde> exited abnormally: exit()
+01:06:09 Jan 24 2026 <g_copland_3005385_0.tmp> failed
+01:08:01 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:08:02 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:08:04 Jan 24 2026 --- job 1 <sde> exited abnormally: exit()
+01:08:06 Jan 24 2026 <g_copland_3005385_0.tmp> failed
+01:09:44 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:09:45 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:09:47 Jan 24 2026 --- job 1 <sde> exited abnormally: exit()
+01:09:49 Jan 24 2026 <g_copland_3005385_0.tmp> failed
+01:13:10 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:13:10 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:13:12 Jan 24 2026 --- job 1 <sde> exited abnormally: exit()
+01:13:15 Jan 24 2026 <g_copland_3005385_0.tmp> failed
+01:17:42 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:17:43 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:17:46 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:17:47 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:18:01 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:18:03 Jan 24 2026 <g_copland_3005385_0.tmp> done (21 sec)
+01:23:30 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:23:32 Jan 24 2026 <g_copland_3005385_0.tmp> done (2 sec)
+01:23:51 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:23:52 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:23:55 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:23:56 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:24:17 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:24:19 Jan 24 2026 <g_copland_3005385_0.tmp> done (28 sec)
+01:30:04 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:30:05 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:30:08 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:30:09 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:30:26 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:30:28 Jan 24 2026 <g_copland_3005385_0.tmp> done (24 sec)
+01:32:52 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:32:53 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:32:56 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:32:58 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:33:15 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:33:17 Jan 24 2026 <g_copland_3005385_0.tmp> done (25 sec)
+01:35:13 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:35:14 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:35:17 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:35:18 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:35:34 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:35:36 Jan 24 2026 <g_copland_3005385_0.tmp> done (23 sec)
+01:39:17 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:39:18 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:39:21 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:39:23 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:39:48 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:39:50 Jan 24 2026 <g_copland_3005385_0.tmp> done (33 sec)
+01:42:48 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:42:49 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:42:53 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:42:54 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:43:42 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:43:44 Jan 24 2026 <g_copland_3005385_0.tmp> done (56 sec)
+01:45:47 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:45:48 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:45:52 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:45:54 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:46:19 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:46:21 Jan 24 2026 <g_copland_3005385_0.tmp> done (34 sec)
+01:49:09 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:49:10 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:49:14 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:49:15 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:49:42 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:49:44 Jan 24 2026 <g_copland_3005385_0.tmp> done (35 sec)
+01:51:48 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:51:49 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:51:52 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:51:54 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:52:27 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:52:30 Jan 24 2026 <g_copland_3005385_0.tmp> done (42 sec)
+01:54:05 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:54:05 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+01:54:09 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+01:54:11 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:54:39 Jan 24 2026 --- job 14 <sdevice> exited abnormally: exit()
+01:54:42 Jan 24 2026 <g_copland_3005385_0.tmp> failed
+01:55:28 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+01:55:29 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+01:55:56 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+01:55:58 Jan 24 2026 <g_copland_3005385_0.tmp> done (30 sec)
+11:48:20 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:48:21 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+11:48:23 Jan 24 2026 --- job 1 <sde> exited abnormally: exit()
+11:48:25 Jan 24 2026 <g_copland_3005385_0.tmp> failed
+11:53:08 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:53:09 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+11:53:11 Jan 24 2026 --- job 1 <sde> exited abnormally: exit()
+11:53:13 Jan 24 2026 <g_copland_3005385_0.tmp> failed
+11:54:54 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:54:55 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+11:54:59 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+11:55:00 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+11:55:42 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+11:55:44 Jan 24 2026 <g_copland_3005385_0.tmp> done (50 sec)
+11:59:31 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:59:32 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+12:00:12 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+12:00:14 Jan 24 2026 <g_copland_3005385_0.tmp> done (43 sec)
+17:14:18 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+17:14:19 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+17:14:23 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+17:14:24 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+17:15:05 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+17:15:07 Jan 24 2026 <g_copland_3005385_0.tmp> done (49 sec)
+17:42:00 Jan 24 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+17:42:00 Jan 24 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+17:42:04 Jan 24 2026 +++ job 1 <sde> done: exit(0)
+17:42:06 Jan 24 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+17:42:47 Jan 24 2026 +++ job 14 <sdevice> done: exit(0)
+17:42:50 Jan 24 2026 <g_copland_3005385_0.tmp> done (50 sec)
+15:22:28 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:22:29 Jan 29 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:22:33 Jan 29 2026 +++ job 1 <sde> done: exit(0)
+15:22:35 Jan 29 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+15:22:38 Jan 29 2026 --- job 14 <sdevice> exited abnormally: exit()
+15:22:40 Jan 29 2026 <g_copland_3005385_0.tmp> failed
+15:24:32 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:24:33 Jan 29 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:24:37 Jan 29 2026 +++ job 1 <sde> done: exit(0)
+15:24:38 Jan 29 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+15:25:18 Jan 29 2026 +++ job 14 <sdevice> done: exit(0)
+15:25:20 Jan 29 2026 <g_copland_3005385_0.tmp> done (48 sec)
+15:34:25 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:34:26 Jan 29 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:34:29 Jan 29 2026 +++ job 1 <sde> done: exit(0)
+15:34:31 Jan 29 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+15:35:14 Jan 29 2026 +++ job 14 <sdevice> done: exit(0)
+15:35:16 Jan 29 2026 <g_copland_3005385_0.tmp> done (51 sec)
+15:38:49 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:38:50 Jan 29 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:38:54 Jan 29 2026 +++ job 1 <sde> done: exit(0)
+15:38:55 Jan 29 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+15:39:40 Jan 29 2026 +++ job 14 <sdevice> done: exit(0)
+15:39:42 Jan 29 2026 <g_copland_3005385_0.tmp> done (53 sec)
+15:44:36 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:44:37 Jan 29 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:44:40 Jan 29 2026 +++ job 1 <sde> done: exit(0)
+15:44:42 Jan 29 2026     job 14 <sdevice> started on host 'copland': "sdevice pp14_des.cmd"
+15:44:55 Jan 29 2026 +++ job 14 <sdevice> done: exit(0)
+15:44:56 Jan 29 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:45:05 Jan 29 2026 --- job 51 <sdevice> exited abnormally: exit()
+15:45:08 Jan 29 2026 <g_copland_3005385_0.tmp> failed
+15:47:01 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:47:02 Jan 29 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:47:06 Jan 29 2026 +++ job 1 <sde> done: exit(0)
+15:47:08 Jan 29 2026     job 14 <sdevice> started on host 'copland': "sdevice pp14_des.cmd"
+15:47:47 Jan 29 2026 +++ job 14 <sdevice> done: exit(0)
+15:47:48 Jan 29 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:48:26 Jan 29 2026 +++ job 51 <sdevice> done: exit(0)
+15:48:28 Jan 29 2026 <g_copland_3005385_0.tmp> done (87 sec)
+15:54:31 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:54:33 Jan 29 2026     job 14 <sdevice> started on host 'copland': "sdevice pp14_des.cmd"
+15:55:17 Jan 29 2026 +++ job 14 <sdevice> done: exit(0)
+15:55:18 Jan 29 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:56:00 Jan 29 2026 +++ job 51 <sdevice> done: exit(0)
+15:56:03 Jan 29 2026 <g_copland_3005385_0.tmp> done (92 sec)
+15:58:56 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:58:57 Jan 29 2026     job 58 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp58_des.cmd"
+15:59:42 Jan 29 2026 +++ job 58 <sdevice> done: exit(0)
+15:59:44 Jan 29 2026 <g_copland_3005385_0.tmp> done (48 sec)
+16:04:54 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:04:55 Jan 29 2026     job 58 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp58_des.cmd"
+16:05:01 Jan 29 2026 --- job 58 <sdevice> exited abnormally: exit()
+16:05:03 Jan 29 2026 <g_copland_3005385_0.tmp> failed
+16:11:11 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:11:12 Jan 29 2026     job 58 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp58_des.cmd"
+16:11:57 Jan 29 2026 +++ job 58 <sdevice> done: exit(0)
+16:12:00 Jan 29 2026 <g_copland_3005385_0.tmp> done (49 sec)
+16:13:28 Jan 29 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:13:29 Jan 29 2026     job 58 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp58_des.cmd"
+16:14:16 Jan 29 2026 +++ job 58 <sdevice> done: exit(0)
+16:14:19 Jan 29 2026 <g_copland_3005385_0.tmp> done (51 sec)
+20:13:49 Jan 30 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:13:50 Jan 30 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:14:31 Jan 30 2026 +++ job 51 <sdevice> done: exit(0)
+20:14:33 Jan 30 2026 <g_copland_3005385_0.tmp> done (44 sec)
+17:53:57 Jan 31 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+17:53:58 Jan 31 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+17:54:02 Jan 31 2026 +++ job 1 <sde> done: exit(0)
+17:54:04 Jan 31 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+17:54:45 Jan 31 2026 +++ job 51 <sdevice> done: exit(0)
+17:54:47 Jan 31 2026 <g_copland_3005385_0.tmp> done (50 sec)
+23:37:51 Jan 31 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+23:37:52 Jan 31 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+23:37:55 Jan 31 2026 +++ job 1 <sde> done: exit(0)
+23:37:56 Jan 31 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:38:24 Jan 31 2026 +++ job 51 <sdevice> done: exit(0)
+23:38:26 Jan 31 2026 <g_copland_3005385_0.tmp> done (35 sec)
+15:40:51 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:40:52 Feb 01 2026 <g_copland_3005385_0.tmp> failed: nok
+15:41:30 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:41:30 Feb 01 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:41:33 Feb 01 2026 +++ job 1 <sde> done: exit(0)
+15:41:35 Feb 01 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:42:03 Feb 01 2026 +++ job 51 <sdevice> done: exit(0)
+15:42:06 Feb 01 2026 <g_copland_3005385_0.tmp> done (36 sec)
+15:43:24 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:43:25 Feb 01 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+15:43:29 Feb 01 2026 --- job 65 <sdevice> exited abnormally: exit()
+15:43:31 Feb 01 2026 <g_copland_3005385_0.tmp> failed
+15:43:40 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:43:41 Feb 01 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:43:45 Feb 01 2026 --- job 51 <sdevice> exited abnormally: exit()
+15:43:47 Feb 01 2026 <g_copland_3005385_0.tmp> failed
+15:45:43 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:45:44 Feb 01 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:46:09 Feb 01 2026 +++ job 51 <sdevice> done: exit(0)
+15:46:12 Feb 01 2026 <g_copland_3005385_0.tmp> done (29 sec)
+15:47:14 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:47:16 Feb 01 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:47:40 Feb 01 2026 +++ job 51 <sdevice> done: exit(0)
+15:47:42 Feb 01 2026 <g_copland_3005385_0.tmp> done (28 sec)
+15:50:36 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:50:37 Feb 01 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:50:40 Feb 01 2026 +++ job 1 <sde> done: exit(0)
+15:50:42 Feb 01 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:51:00 Feb 01 2026 +++ job 51 <sdevice> done: exit(0)
+15:51:03 Feb 01 2026 <g_copland_3005385_0.tmp> done (27 sec)
+15:53:00 Feb 01 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+15:53:01 Feb 01 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+15:53:04 Feb 01 2026 +++ job 1 <sde> done: exit(0)
+15:53:06 Feb 01 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+15:53:25 Feb 01 2026 +++ job 51 <sdevice> done: exit(0)
+15:53:27 Feb 01 2026 <g_copland_3005385_0.tmp> done (27 sec)
+17:00:20 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+17:00:21 Feb 02 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+17:00:24 Feb 02 2026 +++ job 1 <sde> done: exit(0)
+17:00:26 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+17:01:01 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+17:01:03 Feb 02 2026 <g_copland_3005385_0.tmp> done (43 sec)
+17:34:09 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+17:34:10 Feb 02 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+17:34:45 Feb 02 2026 +++ job 65 <sdevice> done: exit(0)
+17:34:46 Feb 02 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+17:34:49 Feb 02 2026 +++ job 1 <sde> done: exit(0)
+17:34:50 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+17:35:46 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+17:35:48 Feb 02 2026 <g_copland_3005385_0.tmp> done (99 sec)
+18:36:19 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:36:19 Feb 02 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:36:22 Feb 02 2026 +++ job 1 <sde> done: exit(0)
+18:36:25 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+18:36:59 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+18:37:02 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+18:38:10 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:38:12 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+18:38:48 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+18:38:50 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+18:40:29 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:40:30 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+18:41:07 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+18:41:09 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+18:43:37 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:43:39 Feb 02 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+18:44:20 Feb 02 2026 --- job 65 <sdevice> exited abnormally: exit()
+18:44:23 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+18:46:19 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:46:20 Feb 02 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:46:23 Feb 02 2026 +++ job 1 <sde> done: exit(0)
+18:46:24 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+18:47:20 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+18:47:22 Feb 02 2026 <g_copland_3005385_0.tmp> done (63 sec)
+18:51:59 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:52:00 Feb 02 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+18:53:02 Feb 02 2026 +++ job 65 <sdevice> done: exit(0)
+18:53:04 Feb 02 2026 <g_copland_3005385_0.tmp> done (65 sec)
+18:55:29 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:55:31 Feb 02 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+18:56:36 Feb 02 2026 +++ job 65 <sdevice> done: exit(0)
+18:56:38 Feb 02 2026 <g_copland_3005385_0.tmp> done (69 sec)
+18:58:54 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:58:55 Feb 02 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+19:00:08 Feb 02 2026 +++ job 65 <sdevice> done: exit(0)
+19:00:10 Feb 02 2026 <g_copland_3005385_0.tmp> done (76 sec)
+19:01:11 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+19:01:12 Feb 02 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+19:02:02 Feb 02 2026 +++ job 65 <sdevice> done: exit(0)
+19:02:04 Feb 02 2026 <g_copland_3005385_0.tmp> done (53 sec)
+19:05:27 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+19:05:29 Feb 02 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+19:05:51 Feb 02 2026 +++ job 65 <sdevice> done: exit(0)
+19:05:53 Feb 02 2026 <g_copland_3005385_0.tmp> done (26 sec)
+19:19:55 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+19:19:56 Feb 02 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+19:19:59 Feb 02 2026 +++ job 1 <sde> done: exit(0)
+19:20:01 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+19:21:06 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+19:21:09 Feb 02 2026 <g_copland_3005385_0.tmp> done (74 sec)
+19:23:44 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+19:23:45 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+19:24:50 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+19:24:52 Feb 02 2026 <g_copland_3005385_0.tmp> done (68 sec)
+19:26:09 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+19:26:11 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+19:26:13 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+19:26:15 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:11:31 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:11:33 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:11:35 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:11:37 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:12:34 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:12:35 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:12:37 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:12:40 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:18:02 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:18:03 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:18:06 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:18:09 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:18:36 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:18:37 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:18:40 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:18:42 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:20:03 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:20:04 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:20:07 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:20:09 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:20:47 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:20:48 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:20:50 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:20:53 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:23:03 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:23:04 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:23:39 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:23:41 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:27:25 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:27:27 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:28:28 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+20:28:31 Feb 02 2026 <g_copland_3005385_0.tmp> done (66 sec)
+20:31:40 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:31:41 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:32:45 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+20:32:47 Feb 02 2026 <g_copland_3005385_0.tmp> done (67 sec)
+20:37:27 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:37:28 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:38:02 Feb 02 2026 --- job 51 <sdevice> exited abnormally: exit()
+20:38:04 Feb 02 2026 <g_copland_3005385_0.tmp> failed
+20:38:44 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:38:45 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:39:33 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+20:39:35 Feb 02 2026 <g_copland_3005385_0.tmp> done (51 sec)
+20:48:51 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:48:53 Feb 02 2026     job 14 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp14_des.cmd"
+20:49:36 Feb 02 2026 +++ job 14 <sdevice> done: exit(0)
+20:49:39 Feb 02 2026 <g_copland_3005385_0.tmp> done (48 sec)
+20:51:10 Feb 02 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+20:51:12 Feb 02 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+20:52:02 Feb 02 2026 +++ job 51 <sdevice> done: exit(0)
+20:52:05 Feb 02 2026 <g_copland_3005385_0.tmp> done (55 sec)
+11:35:21 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:35:21 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+11:35:24 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+11:35:27 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:36:00 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+11:36:03 Feb 03 2026 <g_copland_3005385_0.tmp> done (42 sec)
+11:37:50 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:37:51 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:38:09 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+11:38:11 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+11:38:47 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:38:48 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:39:17 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+11:39:19 Feb 03 2026 <g_copland_3005385_0.tmp> done (32 sec)
+11:40:33 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:40:34 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:40:59 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+11:41:01 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+11:41:27 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:41:28 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:41:53 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+11:41:55 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+11:42:50 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:42:51 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:43:20 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+11:43:22 Feb 03 2026 <g_copland_3005385_0.tmp> done (32 sec)
+11:58:04 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:58:05 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:58:44 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+11:58:46 Feb 03 2026 <g_copland_3005385_0.tmp> done (42 sec)
+12:08:19 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:08:20 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:08:22 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+12:08:25 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:08:57 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+12:08:59 Feb 03 2026 <g_copland_3005385_0.tmp> done (40 sec)
+12:09:59 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:10:00 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:10:03 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+12:10:05 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:10:37 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+12:10:39 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+12:13:03 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:13:04 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:13:07 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+12:13:08 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:13:28 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+12:13:30 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+12:14:49 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:14:50 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:15:11 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+12:15:13 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+12:16:07 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:16:08 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:16:10 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+12:16:13 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:16:42 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+12:16:44 Feb 03 2026 <g_copland_3005385_0.tmp> done (37 sec)
+13:27:26 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+13:27:27 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+13:27:30 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+13:27:31 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+13:28:22 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+13:28:24 Feb 03 2026 <g_copland_3005385_0.tmp> done (58 sec)
+16:01:01 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:01:02 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+16:01:05 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+16:01:06 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:01:52 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+16:01:54 Feb 03 2026 <g_copland_3005385_0.tmp> done (53 sec)
+16:04:34 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:04:35 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+16:04:38 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+16:04:41 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:04:43 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+16:04:46 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+16:05:54 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:05:55 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:05:58 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+16:06:00 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+16:07:27 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:07:28 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:07:31 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+16:07:33 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+16:10:02 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:10:04 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:10:55 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+16:10:58 Feb 03 2026 <g_copland_3005385_0.tmp> done (56 sec)
+16:15:04 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:15:05 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:15:55 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+16:15:57 Feb 03 2026 <g_copland_3005385_0.tmp> done (53 sec)
+16:17:25 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:17:26 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+16:17:29 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+16:17:30 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:17:35 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+16:17:37 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+16:18:09 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:18:11 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:18:34 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+16:18:36 Feb 03 2026 <g_copland_3005385_0.tmp> done (27 sec)
+16:19:18 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:19:19 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+16:19:21 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+16:19:24 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:20:19 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+16:20:21 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+16:20:48 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:20:49 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:21:45 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+16:21:47 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+16:22:27 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+16:22:28 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+16:23:23 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+16:23:25 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+22:24:46 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:24:47 Feb 03 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+22:24:50 Feb 03 2026 +++ job 1 <sde> done: exit(0)
+22:24:51 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:25:35 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+22:25:37 Feb 03 2026 <g_copland_3005385_0.tmp> done (51 sec)
+22:26:59 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:27:00 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:27:26 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+22:27:28 Feb 03 2026 <g_copland_3005385_0.tmp> done (29 sec)
+22:28:40 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:28:42 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:29:26 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+22:29:29 Feb 03 2026 <g_copland_3005385_0.tmp> done (49 sec)
+22:30:44 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:30:45 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:31:29 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+22:31:31 Feb 03 2026 <g_copland_3005385_0.tmp> done (47 sec)
+22:37:06 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:37:08 Feb 03 2026 <g_copland_3005385_0.tmp> done (2 sec)
+22:37:12 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:37:13 Feb 03 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:37:59 Feb 03 2026 +++ job 65 <sdevice> done: exit(0)
+22:38:01 Feb 03 2026 <g_copland_3005385_0.tmp> done (49 sec)
+22:39:42 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:39:43 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:40:07 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+22:40:10 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+22:41:10 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:41:12 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:41:54 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+22:41:56 Feb 03 2026 <g_copland_3005385_0.tmp> done (46 sec)
+22:42:51 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:42:52 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:43:44 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+22:43:46 Feb 03 2026 <g_copland_3005385_0.tmp> done (55 sec)
+22:44:42 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:44:43 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:45:21 Feb 03 2026 --- job 51 <sdevice> exited abnormally: exit()
+22:45:23 Feb 03 2026 <g_copland_3005385_0.tmp> failed
+22:45:46 Feb 03 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:45:48 Feb 03 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:46:32 Feb 03 2026 +++ job 51 <sdevice> done: exit(0)
+22:46:35 Feb 03 2026 <g_copland_3005385_0.tmp> done (49 sec)
+10:36:39 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+10:36:40 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+10:37:27 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+10:37:29 Feb 04 2026 <g_copland_3005385_0.tmp> done (50 sec)
+10:39:34 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+10:39:35 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+10:40:21 Feb 04 2026 +++ job 65 <sdevice> done: exit(0)
+10:40:23 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+10:41:06 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+10:41:08 Feb 04 2026 <g_copland_3005385_0.tmp> done (94 sec)
+10:41:57 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+10:41:59 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+10:42:25 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit()
+10:42:27 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+10:43:06 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+10:43:07 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+10:43:53 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+10:43:55 Feb 04 2026 <g_copland_3005385_0.tmp> done (49 sec)
+10:46:13 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+10:46:14 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+10:47:00 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+10:47:03 Feb 04 2026 <g_copland_3005385_0.tmp> done (50 sec)
+10:48:31 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+10:48:32 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+10:49:16 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+10:49:18 Feb 04 2026 <g_copland_3005385_0.tmp> done (47 sec)
+14:04:59 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+14:05:00 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+14:05:29 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit()
+14:05:32 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+14:06:03 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+14:06:04 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+14:06:44 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+14:06:47 Feb 04 2026 <g_copland_3005385_0.tmp> done (44 sec)
+14:08:56 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+14:08:57 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+14:09:28 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit(-1)
+14:09:30 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+14:10:14 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+14:10:15 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+14:10:45 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit()
+14:10:47 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+22:13:13 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:13:14 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:13:56 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit()
+22:13:58 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+22:14:13 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:14:14 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:14:49 Feb 04 2026 --- job 65 <sdevice> exited abnormally: exit()
+22:14:51 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+22:15:14 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:15:16 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:16:04 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:16:06 Feb 04 2026 <g_copland_3005385_0.tmp> done (52 sec)
+22:17:05 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:17:07 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:18:02 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:18:05 Feb 04 2026 <g_copland_3005385_0.tmp> done (60 sec)
+22:20:29 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:20:30 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:21:21 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:21:24 Feb 04 2026 <g_copland_3005385_0.tmp> done (55 sec)
+22:23:05 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:23:06 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:23:55 Feb 04 2026 +++ job 65 <sdevice> done: exit(0)
+22:23:57 Feb 04 2026 <g_copland_3005385_0.tmp> done (52 sec)
+22:25:23 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:25:25 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:25:58 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit()
+22:26:00 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+22:26:34 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:26:35 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:27:33 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:27:35 Feb 04 2026 <g_copland_3005385_0.tmp> done (61 sec)
+22:29:06 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:29:07 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:30:19 Feb 04 2026 --- job 65 <sdevice> exited abnormally: exit()
+22:30:21 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+22:30:58 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:30:59 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:31:55 Feb 04 2026 +++ job 65 <sdevice> done: exit(0)
+22:31:57 Feb 04 2026 <g_copland_3005385_0.tmp> done (59 sec)
+22:32:51 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:32:52 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:33:50 Feb 04 2026 +++ job 65 <sdevice> done: exit(0)
+22:33:52 Feb 04 2026 <g_copland_3005385_0.tmp> done (61 sec)
+22:34:55 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:34:57 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:35:53 Feb 04 2026 +++ job 65 <sdevice> done: exit(0)
+22:35:55 Feb 04 2026 <g_copland_3005385_0.tmp> done (60 sec)
+22:37:51 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:37:52 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:38:38 Feb 04 2026 +++ job 65 <sdevice> done: exit(0)
+22:38:41 Feb 04 2026 <g_copland_3005385_0.tmp> done (50 sec)
+22:39:36 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:39:38 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:41:03 Feb 04 2026 --- job 65 <sdevice> exited abnormally: exit()
+22:41:05 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+22:41:29 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:41:31 Feb 04 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+22:42:25 Feb 04 2026 +++ job 65 <sdevice> done: exit(0)
+22:42:27 Feb 04 2026 <g_copland_3005385_0.tmp> done (58 sec)
+22:43:30 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:43:31 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:44:30 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:44:32 Feb 04 2026 <g_copland_3005385_0.tmp> done (62 sec)
+22:46:58 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:46:59 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:47:53 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:47:55 Feb 04 2026 <g_copland_3005385_0.tmp> done (57 sec)
+22:49:28 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:49:29 Feb 04 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+22:49:32 Feb 04 2026 +++ job 1 <sde> done: exit(0)
+22:49:34 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:50:22 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:50:24 Feb 04 2026 <g_copland_3005385_0.tmp> done (56 sec)
+22:51:36 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:51:38 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:52:38 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:52:41 Feb 04 2026 <g_copland_3005385_0.tmp> done (65 sec)
+22:53:50 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:53:51 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:54:43 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:54:45 Feb 04 2026 <g_copland_3005385_0.tmp> done (55 sec)
+22:55:48 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:55:49 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+22:56:47 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+22:56:49 Feb 04 2026 <g_copland_3005385_0.tmp> done (61 sec)
+22:59:28 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+22:59:29 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:00:28 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+23:00:31 Feb 04 2026 <g_copland_3005385_0.tmp> done (63 sec)
+23:02:21 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+23:02:22 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:03:02 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit()
+23:03:04 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+23:03:39 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+23:03:40 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:04:39 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+23:04:41 Feb 04 2026 <g_copland_3005385_0.tmp> done (62 sec)
+23:05:40 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+23:05:41 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:06:32 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+23:06:34 Feb 04 2026 <g_copland_3005385_0.tmp> done (54 sec)
+23:08:43 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+23:08:45 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:09:21 Feb 04 2026 --- job 51 <sdevice> exited abnormally: exit()
+23:09:23 Feb 04 2026 <g_copland_3005385_0.tmp> failed
+23:09:55 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+23:09:57 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:10:51 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+23:10:53 Feb 04 2026 <g_copland_3005385_0.tmp> done (58 sec)
+23:12:19 Feb 04 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+23:12:20 Feb 04 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+23:13:22 Feb 04 2026 +++ job 51 <sdevice> done: exit(0)
+23:13:24 Feb 04 2026 <g_copland_3005385_0.tmp> done (65 sec)
+11:53:44 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:53:45 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+11:53:48 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+11:53:49 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:54:42 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+11:54:44 Feb 05 2026 <g_copland_3005385_0.tmp> done (60 sec)
+11:58:27 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:58:28 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+11:58:31 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+11:58:33 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:59:20 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+11:59:22 Feb 05 2026 <g_copland_3005385_0.tmp> done (55 sec)
+12:01:08 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:01:09 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:01:12 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:01:15 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:01:46 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:01:48 Feb 05 2026 <g_copland_3005385_0.tmp> done (40 sec)
+12:05:26 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:05:27 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:05:30 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:05:33 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:06:01 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:06:03 Feb 05 2026 <g_copland_3005385_0.tmp> done (37 sec)
+12:07:15 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:07:16 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:07:19 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:07:20 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:08:16 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:08:18 Feb 05 2026 <g_copland_3005385_0.tmp> done (63 sec)
+12:09:38 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:09:39 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:09:42 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:09:44 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:10:35 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:10:37 Feb 05 2026 <g_copland_3005385_0.tmp> done (59 sec)
+12:11:52 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:11:53 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:11:56 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:11:58 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:12:45 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:12:47 Feb 05 2026 <g_copland_3005385_0.tmp> done (55 sec)
+12:14:00 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:14:01 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:14:04 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:14:06 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:14:58 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:15:00 Feb 05 2026 <g_copland_3005385_0.tmp> done (60 sec)
+12:18:10 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:18:11 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:18:14 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:18:16 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:19:12 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:19:14 Feb 05 2026 <g_copland_3005385_0.tmp> done (64 sec)
+12:20:21 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:20:22 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:20:25 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:20:26 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:21:26 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:21:28 Feb 05 2026 <g_copland_3005385_0.tmp> done (67 sec)
+12:26:27 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:26:28 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:26:31 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:26:33 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:26:53 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:26:55 Feb 05 2026 <g_copland_3005385_0.tmp> done (28 sec)
+12:27:52 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:27:53 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:27:56 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:27:57 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:29:07 Feb 05 2026 --- job 51 <sdevice> exited abnormally: exit()
+12:29:09 Feb 05 2026 <g_copland_3005385_0.tmp> failed
+12:29:31 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:29:32 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:29:35 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:29:38 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:31:17 Feb 05 2026 --- job 51 <sdevice> exited abnormally: exit()
+12:31:20 Feb 05 2026 <g_copland_3005385_0.tmp> failed
+12:32:03 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:32:04 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:32:07 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:32:09 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:32:34 Feb 05 2026 --- job 51 <sdevice> exited abnormally: exit()
+12:32:36 Feb 05 2026 <g_copland_3005385_0.tmp> failed
+12:35:39 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:35:40 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:35:43 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:35:44 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:36:10 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:36:12 Feb 05 2026 <g_copland_3005385_0.tmp> done (33 sec)
+12:37:24 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:37:24 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:37:27 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:37:29 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:37:53 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:37:56 Feb 05 2026 <g_copland_3005385_0.tmp> done (32 sec)
+12:40:23 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:40:24 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+12:40:27 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+12:40:30 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+12:40:54 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+12:40:56 Feb 05 2026 <g_copland_3005385_0.tmp> done (33 sec)
+18:36:46 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:36:47 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:36:50 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+18:36:51 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+18:37:29 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+18:37:31 Feb 05 2026 <g_copland_3005385_0.tmp> done (45 sec)
+18:38:30 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:38:31 Feb 05 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+18:38:34 Feb 05 2026 +++ job 1 <sde> done: exit(0)
+18:38:36 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+18:39:07 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+18:39:09 Feb 05 2026 <g_copland_3005385_0.tmp> done (39 sec)
+18:40:26 Feb 05 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:40:27 Feb 05 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+18:41:03 Feb 05 2026 +++ job 51 <sdevice> done: exit(0)
+18:41:05 Feb 05 2026 <g_copland_3005385_0.tmp> done (39 sec)
+11:15:36 Feb 06 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+11:15:36 Feb 06 2026     job 1 <sde> started on host 'copland': "sde -e -l n1_dvs.cmd"
+11:15:39 Feb 06 2026 +++ job 1 <sde> done: exit(0)
+11:15:41 Feb 06 2026     job 51 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp51_des.cmd"
+11:16:36 Feb 06 2026 --- job 51 <sdevice> exited abnormally: exit()
+11:16:39 Feb 06 2026 <g_copland_3005385_0.tmp> failed
+12:11:03 Feb 06 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+12:11:04 Feb 06 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+12:12:08 Feb 06 2026 +++ job 65 <sdevice> done: exit(0)
+12:12:10 Feb 06 2026 <g_copland_3005385_0.tmp> done (67 sec)
+18:18:55 Feb 07 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:18:56 Feb 07 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+18:20:11 Feb 07 2026 +++ job 65 <sdevice> done: exit(0)
+18:20:13 Feb 07 2026 <g_copland_3005385_0.tmp> done (78 sec)
+18:25:01 Feb 07 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:25:03 Feb 07 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+18:26:14 Feb 07 2026 +++ job 65 <sdevice> done: exit(0)
+18:26:16 Feb 07 2026 <g_copland_3005385_0.tmp> done (75 sec)
+18:27:32 Feb 07 2026 <g_copland_3005385_0.tmp> submitted to the batch system
+18:27:33 Feb 07 2026     job 65 <sdevice> started on host 'copland': "sdevice --max_threads 1  pp65_des.cmd"
+18:28:46 Feb 07 2026 +++ job 65 <sdevice> done: exit(0)
+18:28:48 Feb 07 2026 <g_copland_3005385_0.tmp> done (76 sec)

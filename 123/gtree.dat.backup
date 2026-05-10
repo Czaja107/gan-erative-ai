@@ -1,0 +1,132 @@
+# Copyright (C) 1994-2023 Synopsys Inc.
+# swbtree vcurrent, saved by gsub0
+
+# --- simulation flow
+sde sde "" {}
+sde Tpass "0.002" {0.01} V
+sde Nc "1e20" {1e20} V
+sde Tox "0.004" {0.0017} V
+sde Yo "0.005" {0.005} V
+sde Ys "0.0005" {0.0005} V
+sde Xo "0.0005" {0.0005} V
+sde Xs "0.0005" {0.0005} V
+sde Lx "0.01" {0.1} V
+sde Lc "0.015" {0.01} V
+sde Tm "0.003" {0.03} V
+sde Tch "0.001" {0.002} V
+sde Lg "0.001" {0.05} R
+sdevice sdevice "" {}
+sdevice Rc "30" {3000 278 30} V
+sdevice Vmg "0" {-1 -0.5} V
+sdevice y "1" {1} V
+sdevice x "1" {1} V
+sdevice Vgs "2" {4 2} V
+sdevice Em "0.3" {0.3} V
+sdevice eps "25" {25 30} V
+sdevice Es "0.7" {0.7} V
+sdevice E "0.4" {0.4} V
+sdevice F "3e15" {3e15} V
+sdevice mp "20" {20} V
+sdevice workfunction "0" {5.1 0} V
+sdevice TV "1e-10" {1e-10 0} V
+sdevice JF "0" {0} V
+sdevice mn "50" {50 0} V
+sdevice trap "2e13" {2e13 2e12 0 1e12} V
+sdevice Eg "1.8" {1.8} V
+sdevice Vds "1" {1} R
+# --- variables
+# --- scenarios and parameter specs
+scenario default Tpass ""
+scenario default Nc ""
+scenario default Tox ""
+scenario default Yo ""
+scenario default Ys ""
+scenario default Xo ""
+scenario default Xs ""
+scenario default Lx ""
+scenario default Lc ""
+scenario default Tm ""
+scenario default Tch ""
+scenario default Lg ""
+scenario default Rc ""
+scenario default Vmg ""
+scenario default y ""
+scenario default x ""
+scenario default Vgs ""
+scenario default Em ""
+scenario default eps ""
+scenario default Es ""
+scenario default E ""
+scenario default F ""
+scenario default mp ""
+scenario default workfunction ""
+scenario default TV ""
+scenario default JF ""
+scenario default mn ""
+scenario default trap ""
+scenario default Eg ""
+scenario default Vds ""
+# --- simulation tree
+0 33 0 {} {default} 0
+1 13 33 {0.01} {default} 0
+2 12 13 {1e20} {default} 0
+3 11 12 {0.0017} {default} 0
+4 10 11 {0.005} {default} 0
+5 9 10 {0.0005} {default} 0
+6 8 9 {0.0005} {default} 0
+7 7 8 {0.0005} {default} 0
+8 6 7 {0.1} {default} 0
+9 5 6 {0.01} {default} 0
+10 3 5 {0.03} {default} 0
+11 2 3 {0.002} {default} 0
+12 1 2 {0.05} {default} 0
+13 32 1 {} {default} 0
+14 31 32 {3000} {default} 0
+15 30 31 {-1} {default} 0
+16 29 30 {1} {default} 0
+17 28 29 {1} {default} 0
+18 27 28 {4} {default} 0
+19 26 27 {0.3} {default} 0
+20 25 26 {25} {default} 0
+21 24 25 {0.7} {default} 0
+22 23 24 {0.4} {default} 0
+23 22 23 {3e15} {default} 0
+24 21 22 {20} {default} 0
+25 20 21 {5.1} {default} 0
+26 19 20 {1e-10} {default} 0
+27 18 19 {0} {default} 0
+28 17 18 {50} {default} 0
+29 16 17 {2e13} {default} 0
+30 15 16 {1.8} {default} 0
+31 14 15 {1} {default} 0
+25 52 21 {0} {default} 0
+26 53 52 {0} {default} 0
+27 54 53 {0} {default} 0
+28 55 54 {50} {default} 0
+29 56 55 {2e13} {default} 0
+30 57 56 {1.8} {default} 0
+31 58 57 {1} {default} 0
+14 34 32 {278} {default} 0
+15 35 34 {-0.5} {default} 0
+16 36 35 {1} {default} 0
+17 37 36 {1} {default} 0
+18 38 37 {2} {default} 0
+19 39 38 {0.3} {default} 0
+20 40 39 {30} {default} 0
+21 41 40 {0.7} {default} 0
+22 42 41 {0.4} {default} 0
+23 43 42 {3e15} {default} 0
+24 44 43 {20} {default} 0
+25 59 44 {0} {default} 0
+26 60 59 {0} {default} 0
+27 61 60 {0} {default} 0
+28 62 61 {0} {default} 0
+29 63 62 {2e12} {default} 0
+30 64 63 {1.8} {default} 0
+31 65 64 {1} {default} 0
+26 46 59 {1e-10} {default} 0
+27 47 46 {0} {default} 0
+28 48 47 {50} {default} 0
+29 49 48 {0} {default} 0
+30 50 49 {1.8} {default} 0
+31 51 50 {1} {default} 0
